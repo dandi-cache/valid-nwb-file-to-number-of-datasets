@@ -1,0 +1,87 @@
+2026-12-17T10:29:57Z INFO Logging to /tmp/logs/update_2026-12-17T10-29-57Z.log.
+2026-12-17T10:29:57Z INFO Update valid-nwb-file-to-number-of-datasets (base directory /tmp).
+2026-12-17T10:30:00Z INFO Processing 80 items (243579 already recorded).
+2026-12-17T10:30:42Z INFO [1/80] 6ce5b014-4aa9-445d-a2da-fbcaee8a5c78: 109 datasets; 42.7 s; peak memory 236 MiB.
+2026-12-17T10:30:43Z INFO [2/80] 6ce96605-92a4-4412-b6ee-2d843afcd970: 71 datasets; 0.7 s; peak memory 236 MiB.
+2026-12-17T10:30:44Z INFO [3/80] 6ce99a11-2d4b-4068-ac7e-2c59c1337b36: 71 datasets; 0.6 s; peak memory 237 MiB.
+2026-12-17T10:30:47Z INFO [4/80] 6cfb365f-da74-42ba-918a-6cb40868f004: 241 datasets; 3.6 s; peak memory 237 MiB.
+2026-12-17T10:30:55Z INFO [5/80] 6d0aa91d-ea8f-4e36-ad74-7b191d4c12b8: 84 datasets; 8.2 s; peak memory 237 MiB.
+2026-12-17T10:30:57Z INFO [6/80] 6d0bf738-5cb8-4032-b14d-415ef5d66f43: 136 datasets; 1.9 s; peak memory 238 MiB.
+2026-12-17T10:34:30Z INFO [7/80] 6d0c57e7-c54a-40fd-8e61-7e3b5e1b91c9: 627 datasets; 212.8 s; peak memory 626 MiB.
+2026-12-17T10:34:45Z INFO [8/80] 6d178687-3c38-4175-b17d-2adbe000c02c: 134 datasets; 15.2 s; peak memory 626 MiB.
+2026-12-17T10:34:46Z INFO [9/80] 6d1a2b5e-1bfd-40fa-a9fd-cbecad951577: 68 datasets; 0.7 s; peak memory 626 MiB.
+2026-12-17T10:34:47Z INFO [10/80] 6d27ca03-cd10-4d02-8c00-0cd6493e958e: 37 datasets; 0.7 s; peak memory 626 MiB.
+2026-12-17T10:34:48Z INFO [11/80] 6d29445d-2985-46f5-98af-29b582e7a83b: 57 datasets; 1.1 s; peak memory 626 MiB.
+2026-12-17T10:34:50Z INFO [12/80] 6d2b76b3-f6ae-4ecb-a8af-9acc2b0cd9fd: 136 datasets; 2.0 s; peak memory 626 MiB.
+2026-12-17T10:34:52Z INFO [13/80] 6d2cfecd-ab03-4ab7-b691-e9cddbe0dd01: 136 datasets; 1.9 s; peak memory 626 MiB.
+2026-12-17T10:35:01Z INFO [14/80] 6d30aca8-3625-4045-86b3-6bcc79183f5c: 101 datasets; 8.7 s; peak memory 626 MiB.
+2026-12-17T10:35:01Z INFO [15/80] 6d32d06f-44b4-4df3-9946-3ae133859b6d: 71 datasets; 0.7 s; peak memory 626 MiB.
+2026-12-17T10:35:03Z INFO [16/80] 6d3450a5-d6ad-4d7f-8cb2-b64409f49504: 84 datasets; 1.4 s; peak memory 626 MiB.
+2026-12-17T10:35:11Z INFO [17/80] 6d34c85a-8b77-4e3f-ab16-abc36a3fe37c: 84 datasets; 8.7 s; peak memory 626 MiB.
+2026-12-17T10:35:12Z INFO [18/80] 6d38c8d8-263a-4aa1-b86c-f3aa415978c9: 68 datasets; 0.9 s; peak memory 627 MiB.
+2026-12-17T10:35:22Z INFO [19/80] 6d399d57-3fa3-4676-9c64-fb649bef1ee6: 84 datasets; 10.2 s; peak memory 627 MiB.
+2026-12-17T10:35:24Z INFO [20/80] 6d436d14-977b-437c-9f59-a15bd528d9f9: 84 datasets; 1.3 s; peak memory 627 MiB.
+2026-12-17T10:35:26Z INFO [21/80] 6d4ae803-0839-4023-a635-ac917e1be1d6: 136 datasets; 1.8 s; peak memory 627 MiB.
+2026-12-17T10:35:27Z INFO [22/80] 6d4e93d0-b4ca-426f-ad3c-f4b2ed80ac57: 136 datasets; 1.7 s; peak memory 627 MiB.
+2026-12-17T10:35:29Z INFO [23/80] 6d5a636c-6cfb-4735-8062-4275456b67fb: 136 datasets; 1.8 s; peak memory 627 MiB.
+2026-12-17T10:35:47Z INFO [24/80] 6d5f52bc-f1a5-4cbf-bcda-78d56ff354aa: 321 datasets; 18.2 s; peak memory 627 MiB.
+2026-12-17T10:35:49Z INFO [25/80] 6d6018cc-8949-48df-abdf-4a456d1c1896: 140 datasets; 2.0 s; peak memory 627 MiB.
+2026-12-17T10:36:00Z INFO [26/80] 6d750578-c2df-43c3-84ae-590dc176bace: 84 datasets; 11.0 s; peak memory 627 MiB.
+2026-12-17T10:36:02Z INFO [27/80] 6d78c30c-7db9-4146-8231-824a4e4f20d6: 84 datasets; 1.4 s; peak memory 627 MiB.
+2026-12-17T10:36:03Z INFO [28/80] 6d799ffe-b873-4c20-baea-77cd4e6feedc: 94 datasets; 1.3 s; peak memory 627 MiB.
+2026-12-17T10:36:04Z INFO [29/80] 6d7a2d09-e9e9-4409-b7c4-f770d50ed7cd: 37 datasets; 0.6 s; peak memory 627 MiB.
+2026-12-17T10:36:19Z INFO [30/80] 6d856521-c65c-4289-8655-3b5f38cc6624: 162 datasets; 15.3 s; peak memory 627 MiB.
+2026-12-17T10:36:21Z INFO [31/80] 6d891c6a-a151-4b9c-8bc7-fedc84585d9e: 136 datasets; 2.0 s; peak memory 627 MiB.
+2026-12-17T10:36:23Z INFO [32/80] 6d8b1871-316d-459f-9c84-689f085a4058: 140 datasets; 2.3 s; peak memory 627 MiB.
+2026-12-17T10:36:25Z INFO [33/80] 6d8cb8a1-5afa-4db8-a2a9-643eb3ea6017: 136 datasets; 1.9 s; peak memory 627 MiB.
+2026-12-17T10:36:35Z INFO [34/80] 6d91beef-7854-4854-89ca-5b951397ca63: 84 datasets; 10.2 s; peak memory 627 MiB.
+2026-12-17T10:36:42Z INFO [35/80] 6d98e414-e83d-4275-8e0e-8569c7206abf: 120 datasets; 6.5 s; peak memory 627 MiB.
+2026-12-17T10:36:57Z INFO [36/80] 6da016da-0a22-4cdf-a714-6366d65918d8: 170 datasets; 15.3 s; peak memory 627 MiB.
+2026-12-17T10:37:08Z INFO [37/80] 6da21c19-ddb3-4435-8849-a4bd3438e43c: 73 datasets; 11.3 s; peak memory 627 MiB.
+2026-12-17T10:37:28Z INFO [38/80] 6da317cf-21ce-4a75-a05a-b0ef5f9b03ed: 162 datasets; 19.2 s; peak memory 627 MiB.
+2026-12-17T10:37:28Z INFO [39/80] 6dad0198-4ac9-4103-9b44-79a86b3c009b: 68 datasets; 0.8 s; peak memory 627 MiB.
+2026-12-17T10:37:30Z INFO [40/80] 6db6ce10-23cd-47d1-9896-ddcbad1d0975: 65 datasets; 1.1 s; peak memory 627 MiB.
+2026-12-17T10:37:30Z INFO [41/80] 6dc92b79-ba1c-4a3d-9eae-7d67b7faa3a3: 35 datasets; 0.5 s; peak memory 627 MiB.
+2026-12-17T10:37:31Z INFO [42/80] 6dc982ac-efcb-41b0-a109-6f14c6bb7600: 71 datasets; 0.7 s; peak memory 627 MiB.
+2026-12-17T10:37:45Z INFO [43/80] 6dd0b3a8-f342-49bd-a708-feea9201fc12: 134 datasets; 13.8 s; peak memory 628 MiB.
+2026-12-17T10:37:45Z INFO [44/80] 6dd1e17c-098b-466a-abc6-c6f660a3366d: 71 datasets; 0.6 s; peak memory 628 MiB.
+2026-12-17T10:38:01Z INFO [45/80] 6dd41412-f884-4592-a09d-d024c3c2116d: 124 datasets; 16.3 s; peak memory 628 MiB.
+2026-12-17T10:38:02Z INFO [46/80] 6dd4df36-7bcf-45bf-b19e-01a807d07e23: 71 datasets; 0.6 s; peak memory 628 MiB.
+2026-12-17T10:38:12Z INFO [47/80] 6dd99610-a6e8-4736-8623-00f283d9739c: 126 datasets; 9.5 s; peak memory 628 MiB.
+2026-12-17T10:41:42Z INFO [48/80] 6ddcc2c3-faf6-4b8e-8fff-ffcb655c1823: 627 datasets; 210.9 s; peak memory 628 MiB.
+2026-12-17T10:41:54Z INFO [49/80] 6de07edf-e133-4dd1-b5c1-6fd39ce173da: 126 datasets; 11.6 s; peak memory 628 MiB.
+2026-12-17T10:41:56Z INFO [50/80] 6de0c1b3-2995-45b6-88c3-c04db3ae2ebf: 136 datasets; 1.8 s; peak memory 628 MiB.
+2026-12-17T10:41:56Z INFO [50/80] 6de0c1b3-2995-45b6-88c3-c04db3ae2ebf: checkpointed 243629 new records.
+2026-12-17T10:41:58Z INFO [51/80] 6de3ea55-3d26-4597-98f8-160ccc28b5c0: 140 datasets; 2.2 s; peak memory 628 MiB.
+2026-12-17T10:45:34Z INFO [52/80] 6de83055-a197-4c56-862b-a8b0e1c6981e: 627 datasets; 216.3 s; peak memory 629 MiB.
+2026-12-17T10:45:43Z INFO [53/80] 6dea42da-201e-4192-84a6-4a88f5b5ec99: 85 datasets; 8.9 s; peak memory 629 MiB.
+2026-12-17T10:45:58Z INFO [54/80] 6dea9664-3e9e-4211-804f-d6e3d28bb779: 170 datasets; 14.7 s; peak memory 629 MiB.
+2026-12-17T10:45:59Z INFO [55/80] 6deaaf10-1c8b-475c-a5a4-c5a4bf883707: 108 datasets; 1.1 s; peak memory 630 MiB.
+2026-12-17T10:47:23Z INFO [56/80] 6deb37af-c756-436c-827d-858d13d33584: 613 datasets; 84.1 s; peak memory 630 MiB.
+2026-12-17T10:47:24Z INFO [57/80] 6decb29e-baf1-423b-af7b-37fd195761cd: 68 datasets; 0.6 s; peak memory 630 MiB.
+2026-12-17T10:47:41Z INFO [58/80] 6decf3c6-4335-4ee6-a758-c7b6ad9b95fb: 119 datasets; 17.0 s; peak memory 630 MiB.
+2026-12-17T10:48:01Z INFO [59/80] 6def4083-46ce-434a-a3c9-f233a00c0ad7: 125 datasets; 19.9 s; peak memory 630 MiB.
+2026-12-17T10:48:09Z INFO [60/80] 6df7a8f3-295d-4916-b7d0-831582dea818: 126 datasets; 8.4 s; peak memory 630 MiB.
+2026-12-17T10:51:46Z INFO [61/80] 6df87830-3424-47c4-8605-aac7c757bd71: 627 datasets; 216.9 s; peak memory 630 MiB.
+2026-12-17T10:51:47Z INFO [62/80] 6e01f9fb-dfef-4552-bd3a-3a415fd6af03: 71 datasets; 0.8 s; peak memory 630 MiB.
+2026-12-17T10:51:56Z INFO [63/80] 6e045841-089a-4a16-94a4-20bee19b9b9d: 130 datasets; 9.2 s; peak memory 630 MiB.
+2026-12-17T10:51:57Z INFO [64/80] 6e074e5b-f66f-423e-b254-98221aeecdd6: 111 datasets; 1.4 s; peak memory 630 MiB.
+2026-12-17T10:52:08Z INFO [65/80] 6e0c23c0-aab1-407c-9154-4de70be70363: 126 datasets; 10.8 s; peak memory 630 MiB.
+2026-12-17T10:52:23Z INFO [66/80] 6e0e76bc-c2de-43e8-9c29-656dd97efc0a: 129 datasets; 14.7 s; peak memory 630 MiB.
+2026-12-17T10:52:32Z INFO [67/80] 6e11c611-17c8-4aff-aa83-8c7c59a83cef: 126 datasets; 9.2 s; peak memory 630 MiB.
+2026-12-17T10:52:33Z INFO [68/80] 6e12367b-6909-4e8b-aa03-f17b2015c874: 37 datasets; 0.6 s; peak memory 630 MiB.
+2026-12-17T10:52:42Z INFO [69/80] 6e166464-5958-4c00-9c34-198987c7fe66: 84 datasets; 9.6 s; peak memory 630 MiB.
+2026-12-17T10:52:52Z INFO [70/80] 6e17cdae-5247-401e-bdde-76f1075f2198: 84 datasets; 9.3 s; peak memory 630 MiB.
+2026-12-17T10:52:55Z INFO [71/80] 6e1b42e7-1102-468a-a4c4-fed620b4244b: 246 datasets; 3.9 s; peak memory 630 MiB.
+2026-12-17T10:53:03Z INFO [72/80] 6e212f48-8cc2-4319-b8ba-abf84fbf3fc3: 67 datasets; 7.8 s; peak memory 630 MiB.
+2026-12-17T10:53:05Z INFO [73/80] 6e21c293-4dbc-4314-96ec-d248f52bf816: 136 datasets; 1.9 s; peak memory 630 MiB.
+2026-12-17T10:53:15Z INFO [74/80] 6e2599b3-c2c4-4e86-b4e7-a79b68788ed9: 130 datasets; 10.0 s; peak memory 630 MiB.
+2026-12-17T10:54:42Z INFO [75/80] 6e263dd5-e167-48ed-8078-2584d2c690f7: 613 datasets; 87.1 s; peak memory 630 MiB.
+2026-12-17T10:54:48Z INFO [76/80] 6e28e1fe-58b9-4ee4-9262-dbc1324d6421: 73 datasets; 5.5 s; peak memory 630 MiB.
+2026-12-17T10:55:18Z INFO [77/80] 6e2bf5a5-4c5d-4b32-beec-be49bd821be2: 128 datasets; 30.1 s; peak memory 630 MiB.
+2026-12-17T10:55:19Z INFO [78/80] 6e325a80-eb35-4259-aab9-052eff0e6c23: 45 datasets; 0.7 s; peak memory 630 MiB.
+2026-12-17T10:55:28Z INFO [79/80] 6e381946-3a69-4f50-9bd4-99c5cfc7d53f: 126 datasets; 9.6 s; peak memory 630 MiB.
+2026-12-17T10:55:30Z INFO [80/80] 6e3c2a60-b3dd-4c97-9d82-db9e80a9516e: 136 datasets; 1.9 s; peak memory 630 MiB.
+2026-12-17T10:55:31Z INFO Wrote 243659 records to /tmp/derivatives/valid_nwb_file_to_number_of_datasets.zarr (80 new, 0 failed) in 25.5 min (peak memory 725 MiB).
+2026-12-17T10:55:31Z INFO Batch summary: considered=80 new=80 failed=0 left=0 stopped=none
+2026-12-17T10:55:31Z INFO Progress: 243,657 of 243,657 candidates recorded (100.0%).
