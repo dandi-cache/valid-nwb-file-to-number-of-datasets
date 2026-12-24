@@ -1,0 +1,23 @@
+2026-12-24T17:44:13Z INFO Logging to /tmp/logs/update_2026-12-24T17-44-13Z.log.
+2026-12-24T17:44:13Z INFO Update valid-nwb-file-to-number-of-datasets (base directory /tmp).
+2026-12-24T17:44:15Z INFO Processing 17 items (252760 already recorded).
+2026-12-24T17:44:19Z INFO [1/17] 13abb15b-87c0-4b62-b052-aa41baeb67e7: 706 datasets; 4.1 s; peak memory 215 MiB.
+2026-12-24T17:44:24Z INFO [2/17] 1cd7982c-9a8e-406c-bf68-a64c4c63d111: 555 datasets; 5.7 s; peak memory 215 MiB.
+2026-12-24T17:44:31Z INFO [3/17] 603bfc1c-966b-4adb-827a-deb984cafb40: 897 datasets; 6.1 s; peak memory 215 MiB.
+2026-12-24T17:44:45Z INFO [4/17] 62f1c1cc-6b06-46a9-9cb6-dfd93d859b1e: 2102 datasets; 14.9 s; peak memory 232 MiB.
+2026-12-24T17:44:54Z INFO [5/17] 6f8874fe-5716-4f18-8c9f-8ea8fdae2ff0: 1119 datasets; 8.4 s; peak memory 232 MiB.
+2026-12-24T17:45:02Z INFO [6/17] 70aa2489-5abc-4cfc-a5cc-6f584bcf689a: 731 datasets; 7.9 s; peak memory 232 MiB.
+2026-12-24T17:45:10Z INFO [7/17] 87543571-9341-4ddb-9cb5-9b07144e36e3: 709 datasets; 8.0 s; peak memory 233 MiB.
+2026-12-24T17:45:16Z INFO [8/17] 9c298547-4159-4780-9514-b3293ad1fb38: 596 datasets; 6.1 s; peak memory 233 MiB.
+2026-12-24T17:45:29Z INFO [9/17] 9edb3475-f97b-4d49-a7a2-d01fb7a28999: 1297 datasets; 13.1 s; peak memory 233 MiB.
+2026-12-24T17:45:37Z INFO [10/17] a217c260-1045-485e-9119-3d0b1f0a46b1: 709 datasets; 8.2 s; peak memory 233 MiB.
+2026-12-24T17:45:43Z INFO [11/17] a22c5c4d-c9ae-4e83-b521-7a8bf1ef3dda: 708 datasets; 5.8 s; peak memory 233 MiB.
+2026-12-24T17:45:49Z INFO [12/17] c1327006-b54f-4470-a27b-f35a0f6779d4: 1284 datasets; 6.5 s; peak memory 233 MiB.
+2026-12-24T17:46:00Z INFO [13/17] d2ef954a-4dba-4e7c-8257-5928fa31ec49: 1788 datasets; 10.6 s; peak memory 233 MiB.
+2026-12-24T17:46:07Z INFO [14/17] e0a29adb-01b3-44a1-8fe1-2f148bfb06b3: 956 datasets; 6.9 s; peak memory 233 MiB.
+2026-12-24T17:46:15Z INFO [15/17] ea151736-327e-4a28-817d-235da60a10f6: 731 datasets; 8.5 s; peak memory 233 MiB.
+2026-12-24T17:46:25Z INFO [16/17] eb8a8933-bf0b-469a-86a9-60aca8084016: 952 datasets; 9.2 s; peak memory 233 MiB.
+2026-12-24T17:46:30Z INFO [17/17] f1f1b830-d4c8-4160-93e1-f3a5ae720f26: 754 datasets; 5.0 s; peak memory 234 MiB.
+2026-12-24T17:46:30Z INFO Wrote 252777 records to /tmp/derivatives/valid_nwb_file_to_number_of_datasets.zarr (17 new, 0 failed) in 2.2 min (peak memory 330 MiB).
+2026-12-24T17:46:30Z INFO Batch summary: considered=17 new=17 failed=0 left=0 stopped=none
+2026-12-24T17:46:30Z INFO Progress: 252,773 of 252,773 candidates recorded (100.0%).
